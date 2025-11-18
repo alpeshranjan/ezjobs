@@ -1,0 +1,17 @@
+# Server files
+server/node_modules/
+server/uploads/
+server/resumes.db
+server/.env
+server/*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+

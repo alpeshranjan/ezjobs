@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Uploader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Resume Uploader</h1>
+    
+    <div class="upload-section">
+      <div class="upload-area" id="uploadArea">
+        <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="17 8 12 3 7 8"></polyline>
+          <line x1="12" y1="3" x2="12" y2="15"></line>
+        </svg>
+        <p class="upload-text">Click to upload or drag and drop</p>
+        <p class="upload-hint">PDF, DOC, DOCX (Max 10MB)</p>
+        <input type="file" id="fileInput" accept=".pdf,.doc,.docx" hidden>
+      </div>
+      
+      <div class="file-info" id="fileInfo" style="display: none;">
+        <div class="file-details">
+          <span class="file-name" id="fileName"></span>
+          <span class="file-size" id="fileSize"></span>
+        </div>
+        <button class="remove-btn" id="removeBtn">×</button>
+      </div>
+    </div>
+
+    <div class="form-section">
+      <div class="input-group">
+        <label for="candidateName">Candidate Name</label>
+        <input type="text" id="candidateName" placeholder="Enter candidate name">
+      </div>
+      
+      <div class="input-group">
+        <label for="candidateEmail">Email</label>
+        <input type="email" id="candidateEmail" placeholder="Enter email address">
+      </div>
+      
+      <div class="input-group">
+        <label for="apiUrl">API Endpoint</label>
+        <input type="text" id="apiUrl" placeholder="http://localhost:3000/api/upload" value="http://localhost:3000/api/upload">
+      </div>
+    </div>
+
+    <button class="upload-btn" id="uploadBtn" disabled>
+      <span class="btn-text">Upload Resume</span>
+      <span class="btn-loader" style="display: none;"></span>
+    </button>
+
+    <div class="status-message" id="statusMessage"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
