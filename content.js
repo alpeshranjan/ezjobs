@@ -9,9 +9,7 @@
     const jobData = {
       companyName: '',
       jobTitle: '',
-      jobDescription: '',
       location: '',
-      salary: '',
       jobUrl: window.location.href
     };
 
@@ -83,19 +81,6 @@
       }
     }
 
-    // Extract job description
-    for (const selector of siteSelectors.description) {
-      const element = document.querySelector(selector);
-      if (element) {
-        jobData.jobDescription = element.textContent.trim() || element.innerText.trim();
-        // Limit description length
-        if (jobData.jobDescription.length > 5000) {
-          jobData.jobDescription = jobData.jobDescription.substring(0, 5000) + '...';
-        }
-        break;
-      }
-    }
-
     // Extract location
     for (const selector of siteSelectors.location) {
       const element = document.querySelector(selector);
@@ -104,18 +89,6 @@
         // Filter out salary info from location
         if (!text.toLowerCase().includes('$') && !text.toLowerCase().includes('salary')) {
           jobData.location = text;
-          break;
-        }
-      }
-    }
-
-    // Extract salary
-    for (const selector of siteSelectors.salary) {
-      const element = document.querySelector(selector);
-      if (element) {
-        const text = element.textContent.trim();
-        if (text.toLowerCase().includes('$') || text.toLowerCase().includes('salary')) {
-          jobData.salary = text;
           break;
         }
       }

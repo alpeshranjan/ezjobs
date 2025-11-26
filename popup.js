@@ -21,9 +21,7 @@ const apiUrlInput = document.getElementById('apiUrl');
 // Job data fields
 const companyNameInput = document.getElementById('companyName');
 const jobTitleInput = document.getElementById('jobTitle');
-const jobDescriptionInput = document.getElementById('jobDescription');
 const locationInput = document.getElementById('location');
-const salaryInput = document.getElementById('salary');
 const jobUrlInput = document.getElementById('jobUrl');
 
 let generalResume = null;
@@ -69,9 +67,7 @@ extractBtn.addEventListener('click', async () => {
         const data = response.data;
         companyNameInput.value = data.companyName || '';
         jobTitleInput.value = data.jobTitle || '';
-        jobDescriptionInput.value = data.jobDescription || '';
         locationInput.value = data.location || '';
-        salaryInput.value = data.salary || '';
         jobUrlInput.value = data.jobUrl || tab.url;
         
         showStatus('Job data extracted successfully!', 'success');
@@ -237,9 +233,7 @@ async function sendToAPI(apiUrl) {
     const jobData = {
       companyName: companyNameInput.value.trim(),
       jobTitle: jobTitleInput.value.trim(),
-      jobDescription: jobDescriptionInput.value.trim(),
       location: locationInput.value.trim(),
-      salary: salaryInput.value.trim(),
       jobUrl: jobUrlInput.value.trim()
     };
 
@@ -306,9 +300,7 @@ function resetForm() {
   specificUploadArea.style.display = 'block';
   companyNameInput.value = '';
   jobTitleInput.value = '';
-  jobDescriptionInput.value = '';
   locationInput.value = '';
-  salaryInput.value = '';
   updateSubmitButton();
   hideStatus();
 }

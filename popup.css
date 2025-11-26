@@ -8,36 +8,42 @@ body {
   width: 500px;
   max-height: 800px;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #000000;
   overflow-y: auto;
+  color: #FFFFFF;
 }
 
 .container {
-  background: white;
+  background: #000000;
   min-height: 100vh;
 }
 
 .header {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: white;
+  background: #000000;
+  color: #FFFF00;
   padding: 24px 20px;
   text-align: center;
+  border-bottom: 4px solid #FFFF00;
 }
 
 .header h1 {
   font-size: 24px;
-  font-weight: 700;
+  font-weight: 900;
   margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 .subtitle {
   font-size: 14px;
-  opacity: 0.9;
+  color: #FFFFFF;
+  font-weight: 700;
 }
 
 .section {
   padding: 20px;
-  border-bottom: 1px solid #e0e0e0;
+  border-bottom: 3px solid #FFFF00;
+  background: #000000;
 }
 
 .section:last-child {
@@ -46,9 +52,11 @@ body {
 
 .section h2 {
   font-size: 18px;
-  color: #333;
+  color: #FFFF00;
   margin-bottom: 16px;
-  font-weight: 600;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 .section-header {
@@ -67,24 +75,30 @@ body {
   align-items: center;
   gap: 6px;
   padding: 8px 16px;
-  background: #667eea;
-  color: white;
-  border: none;
+  background: #FFFF00;
+  color: #000000;
+  border: 3px solid #FFFF00;
   border-radius: 6px;
   font-size: 13px;
-  font-weight: 500;
+  font-weight: 900;
   cursor: pointer;
   transition: all 0.2s;
+  text-transform: uppercase;
 }
 
 .extract-btn:hover:not(:disabled) {
-  background: #5568d3;
+  background: #FFFFFF;
+  color: #000000;
+  border-color: #FFFFFF;
   transform: translateY(-1px);
 }
 
 .extract-btn:disabled {
-  opacity: 0.6;
+  opacity: 0.5;
   cursor: not-allowed;
+  background: #333333;
+  border-color: #666666;
+  color: #999999;
 }
 
 .job-data-content {
@@ -107,33 +121,38 @@ body {
 
 .job-field label {
   font-size: 13px;
-  color: #666;
-  font-weight: 500;
+  color: #FFFF00;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 .job-field input,
 .job-field textarea {
   width: 100%;
   padding: 10px 12px;
-  border: 1px solid #ddd;
+  border: 3px solid #FFFF00;
   border-radius: 6px;
   font-size: 14px;
   font-family: inherit;
   transition: all 0.2s;
-  background: #fafafa;
+  background: #000000;
+  color: #FFFFFF;
+  font-weight: 700;
 }
 
 .job-field input:focus,
 .job-field textarea:focus {
   outline: none;
-  border-color: #667eea;
-  background: white;
-  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  border-color: #FFFFFF;
+  background: #1a1a1a;
+  box-shadow: 0 0 0 4px rgba(255, 255, 0, 0.5);
 }
 
 .job-field input[readonly] {
-  background: #f5f5f5;
+  background: #1a1a1a;
   cursor: not-allowed;
+  border-color: #666666;
 }
 
 .job-field textarea {
@@ -142,20 +161,21 @@ body {
 }
 
 .resume-section {
-  background: #fafafa;
+  background: #000000;
 }
 
 .resume-upload-card {
-  background: white;
+  background: #1a1a1a;
   border-radius: 8px;
   padding: 16px;
   margin-bottom: 16px;
-  border: 1px solid #e0e0e0;
+  border: 3px solid #FFFF00;
   transition: all 0.2s;
 }
 
 .resume-upload-card:hover {
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-color: #FFFFFF;
+  box-shadow: 0 0 0 4px rgba(255, 255, 0, 0.3);
 }
 
 .resume-upload-card:last-child {
@@ -171,66 +191,73 @@ body {
 
 .resume-header h3 {
   font-size: 16px;
-  color: #333;
-  font-weight: 600;
+  color: #FFFF00;
+  font-weight: 900;
+  text-transform: uppercase;
 }
 
 .resume-badge {
   font-size: 11px;
   padding: 4px 10px;
   border-radius: 12px;
-  background: #e3f2fd;
-  color: #1976d2;
-  font-weight: 600;
+  background: #FFFF00;
+  color: #000000;
+  font-weight: 900;
   text-transform: uppercase;
   letter-spacing: 0.5px;
+  border: 2px solid #FFFF00;
 }
 
 .resume-badge.job-specific {
-  background: #fff3e0;
-  color: #e65100;
+  background: #FFFFFF;
+  color: #000000;
+  border-color: #FFFFFF;
 }
 
 .upload-area {
-  border: 2px dashed #ccc;
+  border: 3px dashed #FFFF00;
   border-radius: 8px;
   padding: 32px 20px;
   text-align: center;
   cursor: pointer;
   transition: all 0.3s ease;
-  background: #fafafa;
+  background: #000000;
 }
 
 .upload-area:hover {
-  border-color: #667eea;
-  background: #f0f0ff;
+  border-color: #FFFFFF;
+  background: #1a1a1a;
+  border-style: solid;
 }
 
 .upload-area.dragover {
-  border-color: #667eea;
-  background: #e8eaff;
+  border-color: #FFFFFF;
+  background: #333333;
   transform: scale(1.02);
+  border-style: solid;
 }
 
 .upload-icon {
   width: 40px;
   height: 40px;
-  color: #999;
+  color: #FFFF00;
   margin: 0 auto 12px;
   display: block;
-  stroke-width: 2;
+  stroke-width: 3;
 }
 
 .upload-text {
   font-size: 14px;
-  color: #333;
+  color: #FFFFFF;
   margin-bottom: 4px;
-  font-weight: 500;
+  font-weight: 900;
+  text-transform: uppercase;
 }
 
 .upload-hint {
   font-size: 12px;
-  color: #999;
+  color: #FFFF00;
+  font-weight: 700;
 }
 
 .file-info {
@@ -238,9 +265,9 @@ body {
   align-items: center;
   justify-content: space-between;
   padding: 12px;
-  background: white;
+  background: #1a1a1a;
   border-radius: 6px;
-  border: 1px solid #e0e0e0;
+  border: 3px solid #FFFF00;
 }
 
 .file-details {
@@ -251,8 +278,8 @@ body {
 .file-name {
   display: block;
   font-size: 13px;
-  color: #333;
-  font-weight: 500;
+  color: #FFFFFF;
+  font-weight: 900;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -261,19 +288,20 @@ body {
 .file-size {
   display: block;
   font-size: 11px;
-  color: #999;
+  color: #FFFF00;
   margin-top: 4px;
+  font-weight: 700;
 }
 
 .remove-btn {
-  background: #ff5252;
-  color: white;
-  border: none;
+  background: #FF0000;
+  color: #FFFFFF;
+  border: 3px solid #FF0000;
   border-radius: 50%;
-  width: 24px;
-  height: 24px;
+  width: 28px;
+  height: 28px;
   cursor: pointer;
-  font-size: 18px;
+  font-size: 20px;
   line-height: 1;
   display: flex;
   align-items: center;
@@ -281,39 +309,47 @@ body {
   margin-left: 12px;
   transition: all 0.2s;
   flex-shrink: 0;
+  font-weight: 900;
 }
 
 .remove-btn:hover {
-  background: #ff1744;
+  background: #FFFFFF;
+  color: #FF0000;
+  border-color: #FFFFFF;
   transform: scale(1.1);
 }
 
 .api-section {
-  background: #f9f9f9;
+  background: #000000;
 }
 
 .submit-btn {
   width: calc(100% - 40px);
   margin: 20px;
   padding: 14px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: white;
-  border: none;
+  background: #FFFF00;
+  color: #000000;
+  border: 4px solid #FFFF00;
   border-radius: 8px;
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 900;
   cursor: pointer;
   transition: all 0.2s;
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  box-shadow: 0 0 0 4px rgba(255, 255, 0, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 .submit-btn:hover:not(:disabled) {
+  background: #FFFFFF;
+  color: #000000;
+  border-color: #FFFFFF;
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.4);
 }
 
 .submit-btn:active:not(:disabled) {
@@ -321,7 +357,9 @@ body {
 }
 
 .submit-btn:disabled {
-  background: #ccc;
+  background: #333333;
+  border-color: #666666;
+  color: #999999;
   cursor: not-allowed;
   box-shadow: none;
   opacity: 0.6;
@@ -330,8 +368,8 @@ body {
 .btn-loader {
   width: 20px;
   height: 20px;
-  border: 3px solid rgba(255, 255, 255, 0.3);
-  border-top-color: white;
+  border: 3px solid rgba(0, 0, 0, 0.3);
+  border-top-color: #000000;
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }
@@ -348,6 +386,10 @@ body {
   text-align: center;
   display: none;
   animation: slideIn 0.3s ease;
+  font-weight: 900;
+  border: 3px solid;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 @keyframes slideIn {
@@ -363,39 +405,41 @@ body {
 
 .status-message.success {
   display: block;
-  background: #e8f5e9;
-  color: #2e7d32;
-  border: 1px solid #4CAF50;
+  background: #00FF00;
+  color: #000000;
+  border-color: #00FF00;
 }
 
 .status-message.error {
   display: block;
-  background: #ffebee;
-  color: #c62828;
-  border: 1px solid #ff5252;
+  background: #FF0000;
+  color: #FFFFFF;
+  border-color: #FF0000;
 }
 
 .status-message.info {
   display: block;
-  background: #e3f2fd;
-  color: #1565c0;
-  border: 1px solid #2196F3;
+  background: #0000FF;
+  color: #FFFFFF;
+  border-color: #0000FF;
 }
 
 /* Scrollbar styling */
 body::-webkit-scrollbar {
-  width: 8px;
+  width: 12px;
 }
 
 body::-webkit-scrollbar-track {
-  background: #f1f1f1;
+  background: #000000;
+  border-left: 2px solid #FFFF00;
 }
 
 body::-webkit-scrollbar-thumb {
-  background: #888;
+  background: #FFFF00;
   border-radius: 4px;
+  border: 2px solid #000000;
 }
 
 body::-webkit-scrollbar-thumb:hover {
-  background: #555;
+  background: #FFFFFF;
 }
